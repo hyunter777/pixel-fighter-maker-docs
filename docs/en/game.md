@@ -60,7 +60,6 @@ Open `Assets/PixelActionHero/Samples/HeroPlayerSample.unity` and press **Play**.
 | A / D or arrows | Move |
 | Space or Z | Jump (hold to jump higher) |
 | J or X | Attack; press again during a strike to continue the combo |
-| Left Shift or C | Dash |
 | K or right mouse button | Block |
 | L or E | Roll |
 | 1–9 | Choose what the attack key plays: a combo, Cast or Throw |

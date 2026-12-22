@@ -11,7 +11,7 @@ outfit, a weapon and armor, recolor each part, and save a hero that already runs
   See [Parts and recipes](parts.md) for every name and id.
 - **Colors:** seven built-in palettes and your own colors for each part, plus five skin tones.
 - **24 ready heroes** to start from, from Squire and Samurai to Frost Mage.
-- **23 motions** on every hero, with events at the moment a hit lands. See [Motions and combos](motions.md).
+- **22 motions** on every hero, with events at the moment a hit lands. See [Motions and combos](motions.md).
 - **Combos:** three ready ones, and a panel to build your own.
 - **4 projectiles** with hit effects for the Cast and Throw motions. See [Projectiles](projectiles.md).
 - **Two sample scenes** and a small [scripting API](api.md).

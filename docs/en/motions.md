@@ -1,6 +1,6 @@
 # Motions and combos
 
-Every hero has the same 23 motions, each at its own frame rate (frames are 128×87 px, the ground 2 px above the bottom under originX 64):
+Every hero has the same 22 motions, each at its own frame rate (frames are 128×87 px, the ground 2 px above the bottom under originX 64):
 
 | Motion | Frames | Frames per second | Plays | Event |
 |---|---|---|---|---|
@@ -8,7 +8,6 @@ Every hero has the same 23 motions, each at its own frame rate (frames are 128×
 | `run` | 8 | 12 | loop | |
 | `jump` | 11 | 12 | once | `end` |
 | `land` | 6 | 8 | once | `end` |
-| `dash` | 8 | 12 | once | `end` |
 | `hurt` | 6 | 18 | once | `end` |
 | `slash_a_strike` / `slash_a_recover` | 6 / 6 | 14 / 6 | once | `hit` at frame 3 / `end` |
 | `slash_b_strike` / `slash_b_recover` | 7 / 6 | 13 / 6 | once | `hit` at frame 3 / `end` |

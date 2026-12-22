@@ -41,7 +41,7 @@ The pictures on the slots and the cards show the colors and the skin tone the he
 
 - **Motions** plays one move. **Combos** plays several in a row and shows which step it is on.
 - **Projectile** picks what **Cast** and **Throw** fire: **Auto**, one of the four projectiles, or **Off**. It is saved with the hero.
-- **Pause** and the timeline step through a motion frame by frame.
+- A motion or combo repeats until you press **Pause**. The timeline steps through a motion frame by frame.
 - **−** and **+** zoom, always in whole pixels. **Background** changes the backdrop and **Flip** mirrors the hero.
 
 Changing a part keeps the motion, the zoom and the pause, so you can compare parts in the middle of a motion. Zoom, background and
