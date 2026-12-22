@@ -65,4 +65,4 @@ Open `Assets/PixelActionHero/Samples/HeroPlayerSample.unity` and press **Play**.
 | 1–9 | Choose what the attack key plays: a combo, Cast or Throw |
 
 `HeroPlayerController` in the same folder is the controller it uses. Add it to a saved hero to start from working movement. It
-reads the keys through Unity's `Input` class, so **Active Input Handling** in the Player settings must include the Input Manager.
+works with every **Active Input Handling** setting: the Input Manager, the Input System package or both.
