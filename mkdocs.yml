@@ -1,0 +1,75 @@
+site_name: Pixel Action Hero Maker
+site_description: English manual for Pixel Action Hero Maker, animated pixel-art heroes built from parts for Unity 6.
+site_url: https://hyunter777.github.io/pixel-hero-maker-docs/
+repo_url: https://github.com/hyunter777/pixel-hero-maker-docs
+edit_uri: ''
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.flycat.co.kr
+      name: FlyCat
+copyright: Copyright © 2026 FlyCat
+docs_dir: docs/en
+site_dir: site
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+extra_css:
+  - assets/styles.css
+plugins:
+  - search:
+      lang: en
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+nav:
+  - Start here:
+      - Welcome: index.md
+      - Quick start: quick-start.md
+  - Making heroes:
+      - The editor screen: editor.md
+      - Parts and recipes: parts.md
+      - Motions and combos: motions.md
+      - Projectiles: projectiles.md
+  - In your game:
+      - Using heroes in a game: game.md
+      - Exporting: exporting.md
+      - Scripting API: api.md
+  - Help:
+      - FAQ and troubleshooting: faq.md
+      - Changelog: changelog.md
+      - Support and licenses: support.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn
