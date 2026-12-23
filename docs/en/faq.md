@@ -1,9 +1,12 @@
 # FAQ and troubleshooting
 
-## The editor screen does nothing
+## The text in the editor is too large or too small
 
-The editor is a scene. Choose **Tools ▸ Pixel Action Hero Maker ▸ Open Editor**, then press **Play**. The menu items are greyed out during play
-mode, so stop play mode first.
+The window follows Unity's own **UI Scaling**. Change it in **Edit ▸ Preferences ▸ UI Scaling** and restart Unity.
+
+## The editor says the part library did not load
+
+Reimport the Pixel Action Hero Maker package, then open the window again.
 
 ## Compile errors after import
 

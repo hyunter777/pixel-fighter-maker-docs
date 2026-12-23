@@ -3,7 +3,7 @@
 Pixel Action Hero Maker builds **animated pixel-art action heroes for Unity 6** from swappable parts and colors. Pick an
 outfit, a weapon and armor, recolor each part, and save a hero that already runs, slashes, casts and throws.
 
-![The Pixel Action Hero Maker editor screen](assets/images/editor.png)
+![The Pixel Action Hero Maker editor window](assets/images/editor.png)
 
 ## What is in the package
 
@@ -19,7 +19,7 @@ outfit, a weapon and armor, recolor each part, and save a hero that already runs
 ## Start here
 
 1. Follow the [quick start](quick-start.md) to make and save your first hero.
-2. See what every button does in [The editor screen](editor.md).
+2. See what every button does in [The editor window](editor.md).
 3. Put the hero in your game with [Using heroes in a game](game.md).
 4. Need the frames elsewhere? See [Exporting](exporting.md).
 

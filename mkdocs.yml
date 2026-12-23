@@ -53,7 +53,7 @@ nav:
       - Welcome: index.md
       - Quick start: quick-start.md
   - Making heroes:
-      - The editor screen: editor.md
+      - The editor window: editor.md
       - Parts and recipes: parts.md
       - Motions and combos: motions.md
       - Projectiles: projectiles.md

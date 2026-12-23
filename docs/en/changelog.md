@@ -2,6 +2,7 @@
 
 ## 0.3.0 (December 2026)
 
+- **Editor window:** the editor is a Unity window that works without Play mode and leaves your open scene alone.
 - **Motions:** every motion plays at its own natural speed. New: Cast, Throw and Dash Slash. Dash Slash replaces the old Dash.
 - **Projectiles:** Cast and Throw fire Sword Wave, Dagger, Fireball or Ice Lance, each with a hit effect.
 - **Mage set:** the Mage outfit, the Wizard Hat and the Mage Staff, with two ready heroes.

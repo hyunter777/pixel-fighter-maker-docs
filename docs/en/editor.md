@@ -1,8 +1,9 @@
-# The editor screen
+# The editor window
 
-Choose **Tools ▸ Pixel Action Hero Maker ▸ Open Editor** and press **Play**.
+Choose **Tools ▸ Pixel Action Hero Maker ▸ Open Editor**. It is a normal Unity window: it works without Play mode, can be docked and
+resized, and leaves the scene you have open alone.
 
-![The editor screen](assets/images/editor.png)
+![The editor window](assets/images/editor.png)
 
 - **Left:** the slots, with the part each one wears.
 - **Centre:** the hero, with motions, projectiles and combos below.
@@ -42,7 +43,7 @@ The pictures on the slots and the cards show the colors and the skin tone the he
 - **Motions** plays one move. **Combos** plays several in a row and shows which step it is on.
 - **Projectile** picks what **Cast** and **Throw** fire: **Auto**, one of the four projectiles, or **Off**. It is saved with the hero.
 - A motion or combo repeats until you press **Pause**. The timeline steps through a motion frame by frame.
-- **−** and **+** zoom, always in whole pixels. **Background** changes the backdrop and **Flip** mirrors the hero.
+- **−**, **+** and the mouse wheel zoom, always in whole pixels. **Background** changes the backdrop and **Flip** mirrors the hero.
 
 Changing a part keeps the motion, the zoom and the pause, so you can compare parts in the middle of a motion. Zoom, background and
 flip belong to the preview only and are not saved.
@@ -50,6 +51,7 @@ flip belong to the preview only and are not saved.
 ## Saving and loading
 
 - **Save** writes the hero to `Assets/PixelActionHero/Units/`. Saving the same hero again updates its prefab, also under a new name.
+- Closing the window with unsaved changes asks whether to save them.
 - **Save Copy** saves the hero on stage as another hero and leaves the first one as it was. It is available once the hero has been saved.
 - **Heroes** lists the 24 ready heroes and everything you saved. Click one to load it. **Delete** asks once more before it
   removes a saved hero.

@@ -27,4 +27,6 @@ launcher.choice = "ice_lance";                 // always this one; HeroProjectil
 - **Your own projectile:** put a sheet in `Art/Projectiles/`, add an entry to `projectiles.json` there and choose
   **Assets > Pixel Action Hero Maker > Build Projectiles**. Or make a prefab with `HeroProjectile` and add it to
   `Projectiles/HeroProjectiles.asset`.
-- The hit effects throw pieces that come to rest on the ground, for a shot that lands at the height it was fired from.
+- **Height:** a shot leaves at the height of the hand. That height belongs to the motion: **Cast Height** and **Throw Height** in
+  `Projectiles/HeroProjectiles.asset`. Set one to 0 to use the projectile's own **Launch Offset** instead.
+- The hit effects throw pieces that come to rest on the ground the hero stood on when firing.
