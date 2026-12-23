@@ -111,7 +111,7 @@ def check_site(site):
                 continue
             decoded = unquote(url.path)
             if decoded.startswith('/'):
-                decoded = decoded.removeprefix('/pixel-hero-maker-docs/')
+                decoded = decoded.removeprefix('/pixel-fighter-maker-docs/')
                 target = (site / decoded.lstrip('/')).resolve()
             else:
                 target = (path.parent / decoded).resolve() if decoded else path

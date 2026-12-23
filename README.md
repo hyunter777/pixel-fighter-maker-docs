@@ -1,9 +1,9 @@
-# Pixel Action Hero Maker
+# Pixel Fighter Maker
 
-The online manual of **Pixel Action Hero Maker**, a Unity 6 editor tool that builds animated pixel-art heroes from parts.
+The online manual of **Pixel Fighter Maker**, a Unity 6 editor tool that builds animated pixel-art fighters from parts.
 
-- Manual: https://hyunter777.github.io/pixel-hero-maker-docs/
-- Bug reports: https://github.com/hyunter777/pixel-hero-maker-docs/issues
+- Manual: https://hyunter777.github.io/pixel-fighter-maker-docs/
+- Bug reports: https://github.com/hyunter777/pixel-fighter-maker-docs/issues
 - Publisher: https://www.flycat.co.kr
 
 This repository contains documentation only, not the product.

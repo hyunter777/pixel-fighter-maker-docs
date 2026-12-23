@@ -1,9 +1,11 @@
-# Pixel Action Hero Maker
+# Pixel Fighter Maker
 
-Pixel Action Hero Maker builds **animated pixel-art action heroes for Unity 6** from swappable parts and colors. Pick an
+**2D Action Character & Combo Creator**
+
+Pixel Fighter Maker builds **animated pixel-art fighters for Unity 6** from swappable parts and colors. Pick an
 outfit, a weapon and armor, recolor each part, and save a hero that already runs, slashes, casts and throws.
 
-![The Pixel Action Hero Maker editor window](assets/images/editor.png)
+![The Pixel Fighter Maker editor window](assets/images/editor.png)
 
 ## What is in the package
 

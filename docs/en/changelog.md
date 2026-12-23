@@ -1,23 +1,17 @@
 # Changelog
 
-## 0.3.0 (December 2026)
+## 1.0.0
 
-- **Editor window:** the editor is a Unity window that works without Play mode and leaves your open scene alone.
-- **Motions:** every motion plays at its own natural speed. New: Cast, Throw and Dash Slash. Dash Slash replaces the old Dash.
-- **Projectiles:** Cast and Throw fire Sword Wave, Dagger, Fireball or Ice Lance, each with a hit effect.
-- **Mage set:** the Mage outfit, the Wizard Hat and the Mage Staff, with two ready heroes.
-- **Combos:** a list and a separate edit view, and a row of combos under the preview.
-- **No weapon:** the Weapon slot can be empty.
-- **Save Copy:** saves the hero on stage as another hero.
-- **Part pictures in color:** slots and cards show the chosen colors and skin tone.
-- **Repeating preview:** motions and combos repeat until **Pause**.
-- **Steady preview:** changing a part keeps the motion, the zoom and the pause.
-- **Live color sliders:** the hero follows the custom color sliders.
-- **Covered parts:** a slot hidden by headgear says what covers it.
-- **Shorter names** that fit their cards. Saved heroes are not affected.
-- **Fixed:** Undo after loading a hero could make Save write over that hero.
-- **Fixed:** motion buttons could stop working after changing parts several times.
+First release.
 
-## 0.2.0 (December 2026)
-
-- Build a hero from parts: slots, colors, favourites, locks, Randomize and Undo.
+- **Editor window:** a dockable Unity window that works without Play mode and leaves your open scene alone. It asks before it closes
+  with unsaved changes.
+- **108 parts in 13 slots:** 14 outfits, 14 weapons, headgear, hair, face, shoulders, chest, gloves, belt, boots, cape, back and shield.
+- **Colors:** 7 palettes, custom colors with live sliders, and 5 skin tones.
+- **24 ready heroes**, Randomize with a lock for each slot, and Undo.
+- **14 motions:** Idle, Run, Jump, Land, Hurt, Block, Roll, Slash A, Slash B, Slash C, Heavy, Dash Slash, Cast and Throw.
+- **Combos:** three to start with, and an editor to make your own that any hero can play.
+- **Projectiles:** Sword Wave, Dagger, Fireball and Ice Lance with hit effects, fired by Cast and Throw from the height of the hand.
+- **Save and export:** a prefab that works on its own, or the frames as a PNG sheet.
+- **Samples:** a playable hero for the Input Manager and the Input System, and a scene with your saved heroes.
+- **Full C# source** and an online manual.

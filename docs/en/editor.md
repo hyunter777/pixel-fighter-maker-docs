@@ -1,6 +1,6 @@
 # The editor window
 
-Choose **Tools ▸ Pixel Action Hero Maker ▸ Open Editor**. It is a normal Unity window: it works without Play mode, can be docked and
+Choose **Tools ▸ Pixel Fighter Maker ▸ Open Editor**. It is a normal Unity window: it works without Play mode, can be docked and
 resized, and leaves the scene you have open alone.
 
 ![The editor window](assets/images/editor.png)
@@ -50,7 +50,7 @@ flip belong to the preview only and are not saved.
 
 ## Saving and loading
 
-- **Save** writes the hero to `Assets/PixelActionHero/Units/`. Saving the same hero again updates its prefab, also under a new name.
+- **Save** writes the hero to `Assets/PixelFighter/Units/`. Saving the same hero again updates its prefab, also under a new name.
 - Closing the window with unsaved changes asks whether to save them.
 - **Save Copy** saves the hero on stage as another hero and leaves the first one as it was. It is available once the hero has been saved.
 - **Heroes** lists the 24 ready heroes and everything you saved. Click one to load it. **Delete** asks once more before it

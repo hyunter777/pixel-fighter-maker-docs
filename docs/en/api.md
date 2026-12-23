@@ -1,6 +1,6 @@
 # Scripting API
 
-The runtime classes are in the `FlyCat.PixelActionHero` namespace (assembly `PixelActionHero.Runtime`).
+The runtime classes are in the `FlyCat.PixelFighter` namespace (assembly `PixelFighter.Runtime`).
 
 ## HeroUnit
 

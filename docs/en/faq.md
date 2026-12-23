@@ -6,7 +6,7 @@ The window follows Unity's own **UI Scaling**. Change it in **Edit ▸ Preferenc
 
 ## The editor says the part library did not load
 
-Reimport the Pixel Action Hero Maker package, then open the window again.
+Reimport the Pixel Fighter Maker package, then open the window again.
 
 ## Compile errors after import
 

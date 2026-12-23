@@ -3,7 +3,7 @@
 ## Support
 
 - Email: <hyunter@flycat.co.kr>
-- Bug reports: <https://github.com/hyunter777/pixel-hero-maker-docs/issues>
+- Bug reports: <https://github.com/hyunter777/pixel-fighter-maker-docs/issues>
 - Publisher website: <https://www.flycat.co.kr>
 
 For a problem, include the product version, the Unity version, the render pipeline, the steps to reproduce it and the
@@ -13,7 +13,7 @@ Issues are public. Do not post personal information or the purchased package. Us
 
 ## Product license
 
-Pixel Action Hero Maker — Copyright (c) 2026 FlyCat. All rights reserved. Use of the package is governed by the
+Pixel Fighter Maker — Copyright (c) 2026 FlyCat. All rights reserved. Use of the package is governed by the
 [Standard Unity Asset Store EULA](https://unity.com/legal/as-terms).
 
 ## Third-party credits

@@ -1,6 +1,6 @@
 # Projectiles
 
-Four projectiles, each with its own hit effect, are ready to use as prefabs in `Assets/PixelActionHero/Projectiles/`:
+Four projectiles, each with its own hit effect, are ready to use as prefabs in `Assets/PixelFighter/Projectiles/`:
 
 | Projectile | Id | Fired by default |
 |---|---|---|
@@ -25,7 +25,7 @@ launcher.choice = "ice_lance";                 // always this one; HeroProjectil
 - **On the prefab:** speed, range, hit layers (`hitMask`), triggers and thickness. The hero's own colliders are never hit.
 - **Without a hero:** `projectilePrefab.Launch(feetPosition, facing)` sends one off from anywhere.
 - **Your own projectile:** put a sheet in `Art/Projectiles/`, add an entry to `projectiles.json` there and choose
-  **Assets > Pixel Action Hero Maker > Build Projectiles**. Or make a prefab with `HeroProjectile` and add it to
+  **Assets > Pixel Fighter Maker > Build Projectiles**. Or make a prefab with `HeroProjectile` and add it to
   `Projectiles/HeroProjectiles.asset`.
 - **Height:** a shot leaves at the height of the hand. That height belongs to the motion: **Cast Height** and **Throw Height** in
   `Projectiles/HeroProjectiles.asset`. Set one to 0 to use the projectile's own **Launch Offset** instead.

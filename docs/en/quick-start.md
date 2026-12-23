@@ -3,9 +3,9 @@
 ## 1. Install
 
 1. In **Window ▸ Package Manager**, make sure the project has **uGUI** and **2D Sprite**.
-2. Import the Pixel Action Hero Maker package. Everything goes into `Assets/PixelActionHero/`.
+2. Import the Pixel Fighter Maker package. Everything goes into `Assets/PixelFighter/`.
 
-**Tools ▸ Pixel Action Hero Maker** then holds three items:
+**Tools ▸ Pixel Fighter Maker** then holds three items:
 
 | Menu item | What it does |
 |---|---|
@@ -15,7 +15,7 @@
 
 ## 2. Make a hero
 
-Choose **Tools ▸ Pixel Action Hero Maker ▸ Open Editor**. The window works without Play mode.
+Choose **Tools ▸ Pixel Fighter Maker ▸ Open Editor**. The window works without Play mode.
 
 1. Pick a slot on the left, for example **Outfit** or **Weapon**.
 2. Click a part on the right to put it on. The hero in the centre changes at once.
@@ -27,7 +27,7 @@ one.
 
 ## 3. Save it
 
-Type a name in the top bar and press **Save**. The hero becomes a prefab in `Assets/PixelActionHero/Units/`.
+Type a name in the top bar and press **Save**. The hero becomes a prefab in `Assets/PixelFighter/Units/`.
 
 ## 4. Use it
 

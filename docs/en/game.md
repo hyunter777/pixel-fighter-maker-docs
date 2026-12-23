@@ -1,15 +1,15 @@
 # Using heroes in a game
 
-A saved hero is an ordinary prefab in `Assets/PixelActionHero/Units/`. It carries its own sprites, animation clips and controller. Drag it
+A saved hero is an ordinary prefab in `Assets/PixelFighter/Units/`. It carries its own sprites, animation clips and controller. Drag it
 into a scene, or create it from code:
 
 ```csharp
-using FlyCat.PixelActionHero;
+using FlyCat.PixelFighter;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
 {
-    public GameObject heroPrefab;   // a hero saved in the editor (Assets/PixelActionHero/Units/)
+    public GameObject heroPrefab;   // a hero saved in the editor (Assets/PixelFighter/Units/)
 
     void Start()
     {
@@ -53,7 +53,7 @@ Motions play in place; your game moves the hero. For an example, use the playabl
 
 ## The playable sample
 
-Open `Assets/PixelActionHero/Samples/HeroPlayerSample.unity` and press **Play**.
+Open `Assets/PixelFighter/Samples/HeroPlayerSample.unity` and press **Play**.
 
 | Keys | Action |
 |---|---|

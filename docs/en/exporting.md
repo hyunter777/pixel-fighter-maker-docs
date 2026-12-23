@@ -13,7 +13,7 @@ The command line exports the heroes you saved. Close the project in Unity, then 
 
 ```
 Unity.exe -batchmode -quit -projectPath <your project>
-  -executeMethod FlyCat.PixelActionHero.Editor.HeroBatchExport.Run
+  -executeMethod FlyCat.PixelFighter.Editor.HeroBatchExport.Run
   -heroOut <folder> -heroHeroes all -heroFormat sheet,frames,gif -heroScale 2 -heroPadding 4
 ```
 
@@ -21,7 +21,7 @@ Unity.exe -batchmode -quit -projectPath <your project>
 |---|---|
 | `-heroOut <folder>` | Output folder. |
 | `-heroHeroes all` | Every saved hero, or a comma-separated list of their codes (`HER_...`). |
-| `-heroFolder <folder>` | Save folder to read, if not `Assets/PixelActionHero/Units/`. |
+| `-heroFolder <folder>` | Save folder to read, if not `Assets/PixelFighter/Units/`. |
 | `-heroFormat sheet,frames,gif` | Sheets, one PNG per frame, and animated GIFs. |
 | `-heroScale 1..4` | Whole-number scale. `1` keeps the art pixels unchanged. |
 | `-heroPadding 0..64` | Empty pixels around the art. |
@@ -50,8 +50,8 @@ The example shows the main fields only.
 
 ## Importing a sheet into another Unity project
 
-The other project needs Pixel Action Hero Maker too. Copy the PNG and its JSON into its `Assets/`, select one of them and choose
-**Assets ▸ Pixel Action Hero Maker ▸ Import Frame Sheet**. For a sheet outside the project, use **Import Frame Sheet From File…**.
+The other project needs Pixel Fighter Maker too. Copy the PNG and its JSON into its `Assets/`, select one of them and choose
+**Assets ▸ Pixel Fighter Maker ▸ Import Frame Sheet**. For a sheet outside the project, use **Import Frame Sheet From File…**.
 
 The sprites, clips, controller and a prefab are written next to the sheet, into `<name>_Animations/`. Importing the same sheet again updates them in
 place.
