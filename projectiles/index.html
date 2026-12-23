@@ -434,7 +434,7 @@
   <span class="md-ellipsis">
     
   
-    The editor screen
+    The editor window
   
 
     
@@ -921,7 +921,9 @@
 <li><strong>Your own projectile:</strong> put a sheet in <code>Art/Projectiles/</code>, add an entry to <code>projectiles.json</code> there and choose
   <strong>Assets &gt; Pixel Action Hero Maker &gt; Build Projectiles</strong>. Or make a prefab with <code>HeroProjectile</code> and add it to
   <code>Projectiles/HeroProjectiles.asset</code>.</li>
-<li>The hit effects throw pieces that come to rest on the ground, for a shot that lands at the height it was fired from.</li>
+<li><strong>Height:</strong> a shot leaves at the height of the hand. That height belongs to the motion: <strong>Cast Height</strong> and <strong>Throw Height</strong> in
+  <code>Projectiles/HeroProjectiles.asset</code>. Set one to 0 to use the projectile's own <strong>Launch Offset</strong> instead.</li>
+<li>The hit effects throw pieces that come to rest on the ground the hero stood on when firing.</li>
 </ul>
 
 
